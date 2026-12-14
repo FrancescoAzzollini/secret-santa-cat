@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Secret Santa Cat</title>
+  <link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+  <canvas id="game" aria-label="Secret Santa Cat game"></canvas>
+  <audio id="miao" src="sounds/miao.wav" preload="auto"></audio>
+  <div class="hud">
+    <p class="hint">Arrows move · S slap · F flip · M miao · N music</p>
+    <div class="controls">
+      <button type="button" data-action="prev">Prev</button>
+      <button type="button" data-action="slap">Slap</button>
+      <button type="button" data-action="flip">Flip</button>
+      <button type="button" data-action="miao">Miao</button>
+      <button type="button" data-action="next">Next</button>
+      <button type="button" data-action="music">Music on</button>
+    </div>
+  </div>
+  <script src="js/people.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
